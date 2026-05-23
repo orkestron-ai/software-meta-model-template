@@ -1,40 +1,46 @@
-# [Your Product Name] — AISMM Model
+# [Your Product Name] — AISMM Model (v3)
 
 > Replace this file with a description of your product.
 
-**product_id:** `YOUR-PRODUCT-UUID-REPLACE-THIS-00000000`
-**model_instance_id:** `YOUR-MODEL-INSTANCE-UUID-REPLACE-0000000`
-**AISMM version:** 2.0.0
-**Conformance level:** L1 (target: L3)
+**product_id:** `REPLACE-WITH-PRODUCT-UUID-0000-0000-000000000000`
+**model_instance_id:** `REPLACE-WITH-MODEL-INSTANCE-UUID-0000-000000000000`
+**AISMM version:** 3.0.0
+**Conformance level:** L1 (target: L3 → L5)
+
+Built to the [AISMM v3 specification](https://github.com/orkestron-ai/software-meta-model).
 
 ---
 
 ## What is this?
 
-This repository contains the **AISMM product model** for **[Your Product Name]** — a structured, machine-readable description of the product that covers:
+A ready-to-fill **AISMM product model**. Download it, fill each layer per its guide, then point AI agents at it as full product context.
 
-- what the product is and why it exists (b0, b1)
-- how it is designed and implemented (b2, b3)
-- what it must do (b4, b5)
-- how it runs in production (b6)
-- quality, risk, and compliance (b7)
-- how it changes over time (b8)
-- knowledge traceability (b9)
+A product AISMM repository has **three top-level surfaces**:
 
-Built to the [AISMM v2 specification](https://github.com/orkestron-ai/software-meta-model).
+```text
+00-meta/      → how the MODEL works (the AISMM canon + template mirror; add from the spec repo)
+00-policies/  → how your PRODUCT/TEAM works (normative: rules, methods, policies, recipes)
+aismm/        → your product DATA (bundles → layer directories → record files)
+```
+
+See [`QUICKSTART.md`](./QUICKSTART.md) to get going.
 
 ---
 
-## Getting Started
+## How to fill it
 
-See [QUICKSTART.md](./QUICKSTART.md) for step-by-step setup instructions.
+1. Open `aismm/<bundle>/<layer>/README.md` — it lists the **questions that layer must answer**.
+2. For each item, add a record file named `{record_kind}-{YYMMDDNNNNN}-{memo}.md` in that layer directory.
+3. Delete the `*-26052300001-example.md` files (they are only examples) once you have real records.
+4. Set `kind_class` on every record: `normative` / `descriptive` / `projection`.
+5. Keep `product_id` / `model_instance_id` consistent across all records.
 
 ---
 
 ## Bundle Status
 
 | Bundle | Description | Status |
-|--------|------------|--------|
+|---|---|---|
 | b0 | Product Core | 🔴 not started |
 | b1 | Business Dynamics | 🔴 not started |
 | b2 | System Design | 🔴 not started |
@@ -42,25 +48,21 @@ See [QUICKSTART.md](./QUICKSTART.md) for step-by-step setup instructions.
 | b4 | Product Behavior | 🔴 not started |
 | b5 | User Interaction | 🔴 not started |
 | b6 | Runtime Operations | 🔴 not started |
-| b7 | Quality / Risk / Compliance | 🔴 not started |
+| b7 | Quality, Risk & Compliance | 🔴 not started |
 | b8 | Change Execution | 🔴 not started |
 | b9 | Knowledge Traceability | 🔴 not started |
-| b10 | Data and AI Lifecycle | ⚪ optional |
-| b11 | Organization & Governance | ⚪ optional |
-| b12 | FinOps & Technical Economics | ⚪ optional |
+| b10 | Data and AI Lifecycle | 🔴 not started |
+| b11 | Organization, Ownership & Governance | 🔴 not started |
+| b12 | FinOps & Technical Economics | 🔴 not started |
 
-Update statuses as you fill in bundles:
-- 🔴 not started
-- 🟡 partial
-- 🟢 complete
-- ⚪ not applicable / optional
+Legend: 🔴 not started · 🟡 partial · 🟢 complete · ⚪ optional / N/A
 
 ---
 
 ## Contacts
 
 | Role | Person | Contact |
-|------|--------|---------|
+|---|---|---|
 | Product Owner |  |  |
 | Tech Lead |  |  |
 | AISMM Model Owner |  |  |
