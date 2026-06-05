@@ -9,6 +9,10 @@
   - `00-meta/software-meta-model-main/` — the canon (source of truth)
   - `00-meta/software-meta-model-template-main/` — the structural mirror
 - You can copy them from the spec repo: https://github.com/orkestron-ai/software-meta-model
+- Once vendored, read the canon's bootstrap and workflow surfaces before active modeling work:
+  - `00-meta/software-meta-model-main/Bootstraps/`
+  - `00-meta/software-meta-model-main/aismm-repository-workflow.md`
+  - `00-meta/software-meta-model-main/operational-guides/`
 
 ## 3. Fill the bundles (the work)
 - Go bundle by bundle under `aismm/`. In each layer directory open `README.md` and answer its questions by adding record files.
